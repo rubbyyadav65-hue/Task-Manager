@@ -1,0 +1,135 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial,sans-serif;
+}
+body {
+    background:
+    linear-gradient(135deg, #fe4fbe,#fe0083);
+    min-height: 100vh;
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+.container {
+    background: #9fdd8fce;
+    width: 100%;
+    max-width: 500px;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 10px 25px rgba(red, green, blue, alpha);
+}
+  h1 {
+    text-align: center;
+    margin-bottom: 20px;
+    color: #333;
+  }
+  .input-section {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+  }
+  #taskInput {
+    flex: 1;
+    padding: 12px;
+    border: 2px solid #4503fa;
+    border-radius: 8px;
+    font-size: 16px;
+  }
+  #taskInput:focus {
+    outline: none;
+    border-color: #d774c9;
+  }
+  #addBtn {
+    padding: 12px 20px;
+    border: none;
+    background: #9fdd8fce;
+    color: beige;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 16px;
+
+  }
+  #addBtn:hover {
+    background: #3399ff;
+
+  }
+  .filters {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 20px;
+  }
+  .filters button {
+     flex: 1;
+     margin: 0 5px;
+     padding: 10px;
+     border: none;
+     background: #e6e6e6;
+     border-radius: 8px;
+     cursor: pointer;
+     transition: 0.3s;
+  }
+  .filters button:hover {
+    background: #4facfe;
+    color: #e6e6e6;
+  }
+  #taskList {
+    list-style: none;
+  }
+  .task {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #fe4fbe;
+    padding: 12px;
+    margin-bottom: 10px;
+    border-radius: 8px;
+  }
+  .task.completed span {
+    text-decoration: line-through;
+    color: gray;
+  }
+  .actions button {
+    margin-left: 5px;
+    border: none;
+    padding: 6px 10px;
+    cursor: pointer;
+    border-radius: 5px;
+  }
+  .complete-btn {
+    background: #28a745;
+    color: aliceblue;
+  } 
+  .edit-btn {
+    background: #ffc107;
+    color: black;
+  }
+  .delete-btn {
+    background: #dc3545;
+    color: white;
+  }
+  .footer {
+    margin-top: 20px;
+    text-align: center;
+    color: #555;
+  }
+  .footer p {
+    margin: 5px 0;
+  }
+  @media (max-width: 500px) {
+    .input-section {
+        flex-direction: column;
+    }
+    #addBtn {
+        width: 100%;
+    }
+    .filters {
+        flex-direction: column;
+        gap: 10px;
+    }
+    .filters button {
+        margin: 0;
+    }
+  }
